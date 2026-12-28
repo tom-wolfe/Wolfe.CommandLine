@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This package has been deprecated. Use [Wolfe.Toolbox.CommandLine](https://github.com/tom-wolfe/Wolfe.Toolbox) instead.
+
 [![Wolfe.CommandLine](https://github.com/tom-wolfe/Wolfe.CommandLine/actions/workflows/cicd.yml/badge.svg)](https://github.com/tom-wolfe/Wolfe.CommandLine/actions/workflows/cicd.yml)
 
 # Wolfe.CommandLine
